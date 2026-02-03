@@ -1,0 +1,13 @@
+# Directorios locales de Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Archivos de claves privadas (NUNCA SUBIR)
+*.pem
+
+# Archivos de variables con secretos
+*.tfvars
+
+# Logs de crash
+crash.log
